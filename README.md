@@ -1,6 +1,6 @@
 # Edge Ambassador Operations
 
-Edge Ambassador Operations is a responsive web application for coordinating and growing the ambassador program for the Edge self-custody crypto wallet. It is designed to connect program administrators with ambassadors through activity reporting, proof-of-work review, resource distribution, and performance analytics.
+Edge Ambassador Operations is a responsive web application for coordinating and growing the ambassador program for any crypto project. It is designed to connect program administrators with ambassadors through activity reporting, proof-of-work review, resource distribution, and performance analytics.
 
 > **Project status:** This repository currently contains the responsive ambassador dashboard foundation. Authentication, submission workflows, admin review tools, analytics, and resource management are part of the product vision and are not yet implemented.
 
